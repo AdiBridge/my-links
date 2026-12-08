@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>הקישורים שלי</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="title-row">
+      <h1>הקישורים שלי</h1>
+      <span class="badge">נתוני דמה</span>
+    </div>
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false">מצב כהה</button>
+  </header>
+
+  <section class="controls" aria-label="חיפוש וסינון">
+    <label class="visually-hidden" for="search">חיפוש קישורים</label>
+    <input id="search" class="search" type="search" placeholder="חיפוש לפי כותרת או תיאור…" autocomplete="off">
+    <div id="filters" class="filters" role="group" aria-label="סינון לפי קטגוריה"></div>
+  </section>
+
+  <main>
+    <p id="status" class="status" role="status">טוען קישורים…</p>
+    <div id="links" class="links"></div>
+  </main>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
