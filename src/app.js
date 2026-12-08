@@ -141,7 +141,8 @@ function filteredLinks() {
     const matches =
       !q ||
       link.title.toLowerCase().includes(q) ||
-      link.description.toLowerCase().includes(q);
+      link.description.toLowerCase().includes(q) ||
+      link.url.toLowerCase().includes(q);
     return inCategory && matches;
   });
 }
